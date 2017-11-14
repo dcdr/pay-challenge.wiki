@@ -1,0 +1,7 @@
+## Cost of Benefit 
+There is ambiguity whether the cost of the benefit is to the employee or to the employer. Assuming it is to the employee.
+
+## Discount
+I debated to which class the discount should be associated. It might be the paycheck, since that is where its effect is ultimately seen. It might be the employee thinking that different employees might enjoy different discounts. But I chose to associate the discount to the benefit. Even here, there are some interesting ramifications. The discount described in the challenge is based on the name of the employee and his or her dependents. A benefit such as health insurance applies to the employee and all of his or her dependents. But a benefit such as life insurance might be restricted to the employee only. It would seem, then, that the rule for how a discount is applied is bound tightly to the benefit.
+
+There is also an ambiguity as to whether the discount applies to the family name, given name or both (e.g., Abigail Adams might get a 20% discount, however, that is unlikely to be the intention). I will apply discount only to the given name as this is more interesting. Applying it to the family name would cover most often the employee and all dependents.
