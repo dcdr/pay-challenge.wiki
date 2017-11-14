@@ -10,5 +10,5 @@ A service provided to the _employee_ and his or her _dependents_, the cost of wh
 A reduction in the cost of a _benefit_.
 # Paycheck
 A _salary_ installment paid out on a _schedule_ and from which deductions such as the cost of _benefits_ is removed.
-# Paycheck schedule
+# Pay schedule
 The frequency at which a _paycheck_ is issued.
