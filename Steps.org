@@ -1,7 +1,8 @@
 |Task|Time (hrs)|
 |[[DomainModel][Domain Model]]|.25|
 |[[DataModel][Data Model]]|.5|
-|[[MockUp][Mock ups]]| |
-|[[API][API]| |
+|[[https://freehand.invisionapp.com/freehand/document/ag12Pllqs][Mock up]]| |
+|[[API][API]]| |
+|[[Analysis][Analysis]| |
 
 Total time: .75 hrs.
