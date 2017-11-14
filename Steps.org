@@ -3,6 +3,6 @@
 |[[DataModel][Data Model]]|.5|
 |[[https://freehand.invisionapp.com/freehand/document/ag12Pllqs][Mock up]]| |
 |[[API][API]]| |
-|[[Analysis][Analysis]| |
+|[[Analysis][Analysis]]| |
 
 Total time: .75 hrs.
