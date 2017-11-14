@@ -1,2 +1,2 @@
 [Steps](Steps)  
-[Domain Model](DomainModel)
+[Domain Model](Domain Model)
