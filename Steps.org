@@ -1,7 +1,7 @@
 |Task|Time (hrs)|
 |[[DomainModel][Domain Model]]|.25|
-|[[DataModel][Data Model]]| |
+|[[DataModel][Data Model]]|.5|
 |[[MockUp][Mock ups]]| |
 |[[API][API]| |
 
-Total time: .25 hrs.
+Total time: .75 hrs.
