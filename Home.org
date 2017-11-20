@@ -3,7 +3,7 @@
 |[[https://go.gliffy.com/go/publish/12367008][Data Model]]|.5|
 |[[https://freehand.invisionapp.com/freehand/document/ag12Pllqs][Mock up]]| .75 |
 |App|15|
-|Api|1|
+|Api|2.5|
 |[[Analysis][Analysis]]| .1 |
 
-Total time: 17.6 hrs.
+Total time: 19.1 hrs.
