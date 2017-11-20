@@ -1,3 +1,5 @@
+Follow the hyperlink below for design documents.
+
 |Task|Time (hrs)|
 |[[DomainModel][Domain Model]]|.25|
 |[[https://go.gliffy.com/go/publish/12367008][Data Model]]|.5|
