@@ -1,4 +1,4 @@
-Follow the hyperlink below for design documents.
+Follow the hyperlinks below for design documents.
 
 |Task|Time (hrs)|
 |[[DomainModel][Domain Model]]|.25|
